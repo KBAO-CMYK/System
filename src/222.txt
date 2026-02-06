@@ -1,0 +1,49 @@
+--》lib
+    --〉api.ts
+    --》allutils (通用【独立通用组件/功能】)
+        --〉Checkbox.svelte (复选框)
+        --〉PaginationComponent.svelte (分页组件)
+        --〉ClearSelection.svelte (清空所有选中)
+        --〉ExportSelectedItems.svelte (导出选中)
+        --〉RefreshData.svelte (刷新数据)
+        --》AutoGenerateTime.svelte (自动生成时间)
+        --》ExportCsvUtils.svelte（导出批量操作后csv）
+        --〉ts
+            --》utils.ts
+--》routes
+    --》stock_in
+            --》utils (通用)
+                --〉GenerateTempCodeButton.svelte (生成临时货号)
+                --》GetDefaultAddressValue.svelte (获取地址默认值)
+                --〉ImageUpload.svelte (上传图片)
+                --》constants.ts
+                --〉stock-in-shared.css
+            --〉stock_in（入库）
+                --》BatchStockIn.svelte (连号入库)
+                --》SingleStockIn.svelte (多特征入库)
+                --〉ProductStockIn.svelte（入库主组件）
+
+    --》InventoryManagement (库存管理)
+            --〉InventoryManagement.svelte (筛选和数据表格)
+            --》ts
+                --》InventoryManagement.ts
+            --〉BatchOperations(批量操作（借、还、出库）)
+                --》BatchOperations.svelte（批量借出、批量导出csv）
+                --〉LendModal.svelte （批量借出）
+                --》ReturnModal.svelte （批量归还）
+            --〉SingleOperations(操作（详情、编辑、删除）)
+                --》InventoryDetailModal.svelte（查看详情）
+                --〉EditModal.svelte（编辑）
+                --》DeleteModal.svelte（删除）
+            --》Image（图片）
+                --〉InventoryImage.svelte（图片上传、删除、替换）
+                --》ImagePreview.svelte（图片预览）
+
+    --》Records
+            --〉ts
+                --》Records.ts
+            --》Records.svelte (操作记录)
+
+
+
+
